@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow – Smart To-Do List Manager",
+  "description": "A modern, responsive task management dashboard to organize daily tasks with priorities, due dates, and persistent cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
